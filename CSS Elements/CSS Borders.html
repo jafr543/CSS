@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Borders in CSS Example</title>
+    <style>
+        body{
+            background-color: rgb(140, 140, 216);
+            color: skyblue;
+            font-family: Arial, sans-serif;
+            margin: 20px;   
+        }
+        h1{
+            text-align: center;
+            color: orange;
+        }
+        .AlertCard{
+            background-color: blueviolet;
+            border-left: 5px solid red;
+            border-top-right-radius: 10px;
+            padding: 15px;
+        }
+
+        .SnippetBox{
+                        background-color: blueviolet;
+
+            border: 2px dashed gray;
+            border-radius: 10px;
+            padding: 15px;
+        }
+
+        .Badge{
+                        background-color: blueviolet;
+
+            border: 2px solid blue;
+            border-radius: 50%;
+            padding: 10px;
+            text-align: center;
+        }
+
+        .AccentFrame{
+            background-color: blueviolet;
+            border: 3px double;
+            border-right-color: green;
+            border-left-color: blue;
+            border-top-color: red;
+            border-bottom-color: orange;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Borders in CSS Example</h1>
+
+    <div class="AlertCard">
+        <h2>Alert Card</h2>
+        <p>This is an alert card with a red left border and rounded top-right corner.</p>
+    </div>
+<br><br>
+    <div class="SnippetBox">
+        <h2>Snippet Box</h2>
+        <p>This is a snippet box with a dashed gray border and rounded corners.</p>
+    </div>
+<br><br>
+    <div class="Badge">
+        <h2>Badge</h2>
+        <p>This is a badge with a solid blue border and circular shape.</p>
+    </div>
+<br><br>
+    <div class="AccentFrame">
+        <h2>Accent Frame</h2>
+        <p>This is an accent frame with double borders of different colors on each side.</p>
+    </div>
+</body>
+</html>

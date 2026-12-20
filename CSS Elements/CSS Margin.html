@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Margin</title>
+    <style>
+
+        body{
+            background-color: rgb(140, 140, 216);
+            color: orangered;
+            font-family: Arial, sans-serif;
+            margin: 20px;   
+        }
+        .CenteredWrapper{
+            margin: 0 auto;
+            width: 50%;
+            background-color: lightblue;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .ParagraphSpacing{
+            width: 20%;
+            margin-top: 20px;
+            margin-bottom: 32px;
+            margin-left: 470px;
+            background-color: lightgreen;
+        }
+
+        .OffsetCard{
+            width: 30%;
+            margin-left: -10px;
+            margin-right: 40px;
+            background-color: lightcoral;
+            padding: 15px;
+        }
+
+        .SpacingRhythm{
+            width: 50%;
+            margin: 10px 20px 30px 560px; /* top, right, bottom, left */
+            background-color: lightseagreen;
+            padding: 15px;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>CSS Margin Example</h1>
+
+    <div class="CenteredWrapper">
+        <h2>Centered Wrapper</h2>
+        <p>This div is centered horizontally using margin: 0 auto.</p>
+    </div>
+
+    <div class="ParagraphSpacing">
+        <h2>Paragraph Spacing</h2>
+        <p>This paragraph has a top margin of 20px and a bottom margin of 32px and a left margin of 470px.</p>
+    </div>
+
+    <div class="OffsetCard">
+        <h2>Offset Card</h2>
+        <p>This card has a left margin of -10px and a right margin of 40px, creating an offset effect.</p>
+    </div>
+
+    <div class="SpacingRhythm">
+        <h2>Spacing Rhythm</h2>
+        <p>This div has different margins on each side: 10px top, 20px right, 30px bottom, and 560px left.</p>
+    </div>
+</body>
+</html>

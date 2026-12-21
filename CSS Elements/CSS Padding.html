@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Padding</title>
+    <style>
+        .Action Button{
+            padding: 12px 24px;
+            margin: 10px;
+        }
+
+        .ArticleCard{
+            padding: 20px;
+            background-color: lightblue;
+            border: 1px solid navy;
+            margin: 10px;
+            width: fit-content;
+            height: auto;
+        }
+
+        .CalloutBox{
+            padding: 73px 36px 25px 50px;
+            margin: 10px; 
+            background-color: gray;
+            border: 1px solid goldenrod;
+            width: fit-content;
+            height: auto;
+        }
+
+        .Boxcontent{
+            padding: 30px 250px;
+            background-color: lightgreen;
+            border: 1px solid darkgreen;
+            box-sizing: content-box;
+            margin: 10px;
+            width: fit-content;
+            height: auto;
+        }
+
+        .Boxborder{
+            padding: 30px 250px;
+            background-color: lightcoral;
+            border: 1px solid darkred;
+            box-sizing: border-box;
+            margin: 10px;
+            width: fit-content;
+            height: auto;
+        }
+    </style>
+</head>
+<body>
+    <h1>CSS Padding Example</h1>
+    <div class="Action Button">
+        <h2>Action Button</h2>
+        <button>Click Me</button>
+    </div>
+    <div class="ArticleCard">
+        <h2>Article Card</h2>
+        <p>This card has padding of 20px on all sides.</p>
+    </div>
+    <div class="CalloutBox">
+        <h2>Callout Box</h2>
+        <p>This box has different padding values for each side.</p>
+    </div>
+    <div class="Boxcontent">
+        <h2>Box with Content Box Sizing</h2>
+        <p>This box uses content-box sizing for padding.</p>
+    </div>
+    <div class="Boxborder">
+        <h2>Box with Border Box Sizing</h2>
+        <p>This box uses border-box sizing for padding.</p>
+    </div>
+</body>
+</html>

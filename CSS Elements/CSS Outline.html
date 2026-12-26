@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Outline Example</title>
+    <style>
+        body{
+            font-size: 45px;
+            background-color: aquamarine;
+            color: blueviolet;
+        }
+        button {
+            outline: 2px dotted red;
+            offset: 2px;
+            font-size: 45px;
+            margin-bottom: 5%;
+        }
+
+        button:focus {
+            outline: 2px solid blue;
+            offset: 2px;
+        }
+
+        .BoxOutline {
+            margin-left: 10px;
+            box-sizing: content-box;
+            outline: 5px dashed black;
+            outline-offset: 10px;
+            border: 1px solid navy;
+            width: fit-content;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>this page is for outline example</h1>
+    <div>
+        <button>press here</button>
+    </div>
+    <div class="BoxOutline">
+        <p>this box the outline around him is offset 10px</p>
+    </div>
+
+</body>
+
+</html>
